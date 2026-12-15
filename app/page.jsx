@@ -5,6 +5,22 @@ const FALLBACK_IMG =
 
 const ponteGadea = [
   {
+    name: "The Sinclair",
+    units: 390,
+    cityState: "Chicago, Illinois",
+    currentName: "",
+    website: "https://www.sinclairapts.com/",
+    image: "/images/the-sinclair.jpg",
+  },
+  {
+    name: "The Kensington",
+    units: 381,
+    cityState: "Boston, Massachusetts",
+    currentName: "",
+    website: "https://www.kensingtonboston.com/",
+    image: "/images/the-kensington.jpg",
+  },
+  {
     name: "Veneto Las Olas",
     units: 259,
     cityState: "Fort Lauderdale, Florida",
